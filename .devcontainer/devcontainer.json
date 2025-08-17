@@ -1,0 +1,14 @@
+{
+  "name": "Python 3 SSE Demo",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python"
+      ]
+    }
+  },
+  "forwardPorts": [5000],
+  "postCreateCommand": "pip install --user -r sse-demo/server/requirements.txt -r sse-demo/client/requirements.txt",
+  "remoteUser": "vscode"
+}
